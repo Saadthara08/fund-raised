@@ -1,0 +1,654 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Mechanical Fundraiser | National Competition 2025</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Support our Mechanical Engineering team in their national-level competition. Help us design, build and race our vehicle."
+  />
+
+  <!-- Google Font -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page">
+    <!-- NAVBAR -->
+    <header class="navbar">
+      <div class="container nav-inner">
+        <div class="brand">
+          <div class="brand-logo-img">
+            <img src="mylogo.png" alt="Team Logo" />
+          </div>
+
+          <div>
+            <div class="brand-text-main">Team Wings</div>
+            <div class="brand-text-sub">National Competition 2025</div>
+          </div>
+        </div>
+
+        <nav>
+          <div class="nav-toggle" id="navToggle">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+          <div class="nav-links" id="navLinks">
+            <a href="#home" class="nav-link">Home</a>
+            <a href="#about" class="nav-link">About</a>
+            <a href="#budget" class="nav-link">Budget</a>
+            <a href="#impact" class="nav-link">Impact</a>
+            <a href="#sponsors" class="nav-link">Sponsors</a>
+            <a href="#gallery" class="nav-link">Gallery</a>
+            <a href="#faq" class="nav-link">FAQ</a>
+            <a href="#contact" class="nav-link">Contact</a>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <!-- HERO -->
+    <main>
+      <section id="home" class="hero">
+        <div class="container hero-inner">
+          <!-- LEFT COLUMN -->
+          <div>
+            <div class="hero-pill">
+              <span class="hero-pill-dot"></span>
+              Official Student Project · Mechanical Engineering
+            </div>
+            <h1 class="hero-title">
+              Help Us Build &amp; Race Our
+              <span>National-Level Machine</span>
+            </h1>
+            <p class="hero-text">
+              We are a team of Mechanical Engineering students from
+              <strong>Maharashtra Institute of Technology</strong>, representing our institute at
+              <strong>SAE BAJA</strong>. Your support will directly
+              help us design, fabricate, test, and compete at the national
+              stage.
+            </p>
+            <div class="hero-cta-group">
+              <button class="btn-primary" data-scroll="#donate">
+                Donate Now <span>→</span>
+              </button>
+              <button class="btn-ghost" data-scroll="#about">
+                Learn About the Project
+              </button>
+            </div>
+
+            <div class="hero-stats">
+              <div class="hero-stat">
+                <div class="hero-stat-label">Goal</div>
+                <div class="hero-stat-value" id="goalAmount">₹8,50,000</div>
+              </div>
+              <div class="hero-stat">
+                <div class="hero-stat-label">Raised so far</div>
+                <div class="hero-stat-value" id="raisedAmount">₹4,00,000</div>
+                <div class="hero-stat-chip" id="percentChip">
+                  ▲ <span id="percentText">47%</span> funded
+                </div>
+              </div>
+              <div class="hero-stat">
+                <div class="hero-stat-label">Supporters</div>
+                <div class="hero-stat-value" id="supportersCount">6+</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- HERO RIGHT PANEL -->
+          <aside class="hero-panel">
+            <div class="hero-panel-header">
+              <div>
+                <div class="hero-panel-title">
+                  Fundraising for MechDrive 2025
+                </div>
+                <div class="section-subtitle" style="margin-bottom: 0; font-size: 0.8rem;">
+                  All funds go to the official team account managed by the
+                  Mechanical Engineering department.
+                </div>
+              </div>
+              <div class="badge-live">
+                <span class="badge-dot"></span>
+                <span class="badge-text">LIVE</span>
+              </div>
+            </div>
+
+            <div class="progress-wrapper">
+              <div class="progress-label-row">
+                <span>Overall Progress</span>
+                <strong id="progressPercentLabel">47% FUNDED</strong>
+              </div>
+              <div class="progress-bar">
+                <div class="progress-fill" id="progressFill"></div>
+              </div>
+              <div class="progress-footer">
+                <span>Raised: <strong id="raisedLabel">₹4,00,000</strong></span>
+                <span>Goal: <strong id="goalLabel">₹8,50,000</strong></span>
+              </div>
+              <div class="progress-remaining" id="remainingText">
+                Remaining: ₹4,50,000
+              </div>
+            </div>
+
+            <div class="pill-row">
+              <span class="pill">🔧 Manufacturing &amp; fabrication</span>
+              <span class="pill">🛠️ Components &amp; spares</span>
+              <span class="pill">🧪 Testing &amp; workshop</span>
+              <span class="pill">🚍 Travel &amp; event</span>
+            </div>
+
+            <div class="hero-panel-footer">
+              <div>
+                <strong>Every contribution matters.</strong><br />
+                Even ₹50 helps us buy fasteners, fuel, or testing material.
+              </div>
+              <button class="btn-primary" style="padding: 0.55rem 1rem; font-size: 0.8rem;" data-scroll="#donate">
+                Contribute
+              </button>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <!-- ABOUT SECTION -->
+      <section id="about">
+        <div class="container two-col">
+          <div>
+            <div class="section-tag">About the Team</div>
+            <h2 class="section-heading">Who We Are &amp; What We’re Building</h2>
+            <p class="section-subtitle">
+              We are <strong>Team Wings</strong>, a group of passionate
+              Mechanical Engineering students from <strong>Maharashtra Institute of Technology</strong>,
+              working to design and build a <strong>vehicle</strong>
+              for the <strong>SAE BAJA</strong>.
+            </p>
+
+            <div class="card">
+              <h3>Our Team</h3>
+              <p>
+                The team consists of <strong>36</strong> students across
+                design, analysis, fabrication, electronics, and management
+                roles. Guided by experienced faculty mentors, we are handling
+                the complete lifecycle of the project—from concept to track.
+              </p>
+              <ul class="card-list">
+                <li>
+                  <span class="card-bullet"></span>
+                  <span>Designing chassis, suspension, braking, and powertrain systems.</span>
+                </li>
+                <li>
+                  <span class="card-bullet"></span>
+                  <span>Performing CAD, CAE, and design validation.</span>
+                </li>
+                <li>
+                  <span class="card-bullet"></span>
+                  <span>Fabricating the vehicle in our workshop.</span>
+                </li>
+                <li>
+                  <span class="card-bullet"></span>
+                  <span>Managing logistics, budgeting, and documentation.</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div>
+            <div class="card">
+              <h3>About the Competition</h3>
+              <p>
+                <strong>SAE BAJA</strong> is a national-level event
+                where engineering teams from across India design, build, and
+                test their machines under strict safety and performance rules.
+              </p>
+              <ul class="card-list">
+                <li>
+                  <span class="card-bullet"></span>
+                  <span>Real-world exposure to automotive &amp; manufacturing industry.</span>
+                </li>
+                <li>
+                  <span class="card-bullet"></span>
+                  <span>Evaluation on design, innovation, safety, and endurance.</span>
+                </li>
+                <li>
+                  <span class="card-bullet"></span>
+                  <span>Networking with industry experts and recruiters.</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="card" style="margin-top: 1rem;">
+              <h3>Our Journey So Far</h3>
+              <ul class="card-list">
+                <li>
+                  <span class="card-bullet"></span>
+                  <span>Completed concept design and initial CAD models.</span>
+                </li>
+                <li>
+                  <span class="card-bullet"></span>
+                  <span>Performed basic structural and suspension analysis.</span>
+                </li>
+                <li>
+                  <span class="card-bullet"></span>
+                  <span>Fabricated chassis prototype and steering setup.</span>
+                </li>
+                <li>
+                  <span class="card-bullet"></span>
+                  <span>Shortlisted for <strong>national-level finals</strong> in 2025.</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- BUDGET SECTION -->
+      <section id="budget">
+        <div class="container">
+          <div class="section-tag">Budget &amp; Costs</div>
+          <h2 class="section-heading">Where Your Contribution Will Be Used</h2>
+          <p class="section-subtitle">
+            Every rupee is planned carefully. Below is our estimated budget for
+            the project. We will share updates and basic expense reports to
+            keep all supporters informed.
+          </p>
+
+          <div class="card">
+            <h3>Estimated Project Budget</h3>
+            <table class="budget-table">
+              <thead>
+                <tr>
+                  <th>Expense Head</th>
+                  <th>Details</th>
+                  <th>Amount (₹)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Manufacturing &amp; Fabrication</td>
+                  <td>Chassis, welding, machining, workshop charges</td>
+                  <td>50,000</td>
+                </tr>
+                <tr>
+                  <td>Components &amp; Spares</td>
+                  <td>Engine / motor, tyres, brakes, steering, suspension</td>
+                  <td>3,00,000</td>
+                </tr>
+                <tr>
+                  <td>Testing &amp; Workshop</td>
+                  <td>Track testing, tools, consumables, safety gear</td>
+                  <td>20,000</td>
+                </tr>
+                <tr>
+                  <td>Registration &amp; Documentation</td>
+                  <td>Competition fee, printing, reports, stickers</td>
+                  <td>83,000</td>
+                </tr>
+                <tr>
+                  <td>Travel &amp; Accommodation</td>
+                  <td>Travel for team, local logistics during event</td>
+                  <td>2,00,000</td>
+                </tr>
+              </tbody>
+            </table>
+            <p class="budget-note">
+              Total estimated cost for major heads: <strong>₹6,53,000</strong>.<br />
+              Overall fundraising goal: <strong>₹8,50,000</strong>
+              (includes contingency and unexpected expenses).
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- IMPACT & SPONSORS -->
+      <section id="impact">
+        <div class="container two-col">
+          <div>
+            <div class="section-tag">Impact</div>
+            <h2 class="section-heading">How Your Support Helps</h2>
+            <p class="section-subtitle">
+              Supporting this project is not just about a single event. You are
+              investing in skill-building, innovation, and the future careers
+              of engineering students.
+            </p>
+
+            <div class="card">
+              <h3>Student &amp; Academic Impact</h3>
+              <ul class="card-list">
+                <li>
+                  <span class="card-bullet"></span>
+                  <span>Transforms classroom theory into real-world engineering experience.</span>
+                </li>
+                <li>
+                  <span class="card-bullet"></span>
+                  <span>Develops project management, teamwork, and leadership skills.</span>
+                </li>
+                <li>
+                  <span class="card-bullet"></span>
+                  <span>Improves chances for internships, higher studies, and placements.</span>
+                </li>
+                <li>
+                  <span class="card-bullet"></span>
+                  <span>Builds a strong technical culture in the department &amp; college.</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div id="sponsors">
+            <div class="section-tag">For Sponsors</div>
+            <h2 class="section-heading">Benefits for Companies &amp; Donors</h2>
+            <p class="section-subtitle">
+              We deeply value every supporter. We will acknowledge your
+              contribution and maintain transparency throughout the project.
+            </p>
+
+            <span class="pill-label">Sponsorship Tiers</span>
+            <div class="benefits-grid">
+              <div class="benefit-card">
+                <h4>Company Sponsors</h4>
+                <ul>
+                  <li>Logo on vehicle, banners, and team T-shirts.</li>
+                  <li>Mentions on social media &amp; presentations.</li>
+                  <li>Certificate of appreciation from the team.</li>
+                  <li>Opportunity to interact with team for projects &amp; hiring.</li>
+                </ul>
+              </div>
+
+              <div class="benefit-card">
+                <h4>Alumni &amp; Individual Donors</h4>
+                <ul>
+                  <li>Name on our digital “Supporters Wall”.</li>
+                  <li>Personal thank-you e-mail from the team.</li>
+                  <li>Periodic project updates with photos.</li>
+                </ul>
+              </div>
+
+              <div class="benefit-card">
+                <h4>In-kind Support</h4>
+                <ul>
+                  <li>Material, components, or fabrication support.</li>
+                  <li>Workshop / lab access or technical guidance.</li>
+                  <li>Co-branding for special technical contributions.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- GALLERY -->
+      <section id="gallery">
+        <div class="container">
+          <div class="section-tag">Gallery</div>
+          <h2 class="section-heading">Workshop &amp; Design Snapshots</h2>
+          <p class="section-subtitle">
+            Replace these placeholders with your actual photos: CAD models,
+            workshop fabrication, testing sessions, and team pictures.
+          </p>
+
+          <div class="gallery-grid">
+            <!-- Card 1 -->
+            <div class="gallery-card">
+              <div class="gallery-image">
+                <img src="chassis.png" alt="Chassis Design" />
+              </div>
+              <div class="gallery-caption">
+                Chassis and suspension design prepared in CAD and validated
+                using basic simulations.
+              </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="gallery-card">
+              <div class="gallery-image">
+                <img src="workshopfab.png" alt="Workshop Fabrication" />
+              </div>
+              <div class="gallery-caption">
+                Team members working on welding, cutting, and assembling the chassis in the college workshop.
+              </div>
+            </div>
+
+            <!-- Card 3 (Testing / Track) -->
+            <div class="gallery-card">
+              <div class="gallery-image">
+                <!-- When you have a real testing image, replace the placeholder below -->
+                <img src="testing.jpg" alt="Testing / Track Photo" />
+              </div>
+              <div class="gallery-caption">
+                Initial rolling and braking tests, focusing on safety and
+                stability before the event.
+              </div>
+            </div>
+
+            <!-- Card 4 (Team Group Photo) -->
+            <div class="gallery-card">
+              <div class="gallery-image">
+                <!-- Replace with actual group photo -->
+                <img src="teamgroup.png" alt="Team Group Photo" />
+              </div>
+              <div class="gallery-caption">
+                The full Wings team with faculty mentors from the
+                Mechanical Engineering department.
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- DONATE SECTION -->
+      <section id="donate">
+        <div class="container">
+          <div class="section-tag">Contribute</div>
+          <h2 class="section-heading">How to Donate</h2>
+          <p class="section-subtitle">
+            You can support the team using UPI. After donating, please fill the acknowledgement
+            Google Form so we can thank you and share updates.
+          </p>
+
+          <div class="donate-grid">
+            <!-- UPI CARD -->
+            <div class="donate-card">
+              <h3>Donate via UPI</h3>
+              <div class="donate-lines">
+                <div>
+                  <div class="donate-label">UPI ID</div>
+                  <div class="donate-value">teammechdrive@upi</div>
+                </div>
+                <div>
+                  <div class="donate-label">Suggested Notes / Remark</div>
+                  <div class="donate-value">
+                    "Team Wings National Competition Support"
+                  </div>
+                </div>
+              </div>
+              <div class="donate-highlight">
+                Tip: Use any UPI app (GPay, PhonePe, Paytm, BHIM, etc.) and
+                mention your name  and organisation in the Google Form</Form> .
+              </div>
+              <div class="qr-placeholder">
+                <img src="QR.png" alt="Team UPI QR Code" class="qr-image" />
+              </div>
+            </div>
+
+            <!-- ONLY GOOGLE FORM CARD (NO BANK DETAILS) -->
+            <div class="donate-card">
+              <h3>Fill the Acknowledgement Form</h3>
+              <div class="donate-highlight">
+                After transferring via UPI, please fill this Google Form so we can
+                send you a thank-you mail &amp; project updates:
+                <br /><br />
+                <a 
+                  href="https://forms.gle/ACZiWk6Tz1YiE9yt9" 
+                  target="_blank" 
+                  rel="noopener noreferrer"
+                  style="font-weight: 700; color: #22c55e; text-decoration: underline;"
+                >
+                  Click here to open the Google Form
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ SECTION -->
+      <section id="faq">
+        <div class="container">
+          <div class="section-tag">FAQ</div>
+          <h2 class="section-heading">Frequently Asked Questions</h2>
+          <p class="section-subtitle">
+            Here are answers to some common questions. If you still have
+            doubts, please reach out directly.
+          </p>
+
+          <div class="faq-list">
+            <div class="faq-item">
+              <div class="faq-q">Is my contribution secure?</div>
+              <div class="faq-a">
+                Yes. All contributions go to the official team / department
+                account. The account is monitored by faculty coordinators and
+                follows college norms.
+              </div>
+            </div>
+            <div class="faq-item">
+              <div class="faq-q">
+                Will I get updates about how the funds are used?
+              </div>
+              <div class="faq-a">
+                Yes. We will post periodic updates on this page / social media
+                and send summary updates to donors who share their contact
+                details via the acknowledgement form.
+              </div>
+            </div>
+            <div class="faq-item">
+              <div class="faq-q">
+                Can companies sponsor us with parts or materials instead of cash?
+              </div>
+              <div class="faq-a">
+                Definitely. In-kind sponsorships (e.g., tyres, tools, sheet
+                metal, machining support) are welcome. Please contact us using
+                the details below to discuss details and branding.
+              </div>
+            </div>
+            <div class="faq-item">
+              <div class="faq-q">
+                What happens if you raise more than the target amount?
+              </div>
+              <div class="faq-a">
+                Extra funds will be used to improve the current vehicle,
+                perform additional testing, or kept aside for next year’s
+                competition according to department guidelines.
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT SECTION -->
+      <section id="contact">
+        <div class="container contact-grid">
+          <div>
+            <div class="section-tag">Contact</div>
+            <h2 class="section-heading">Get in Touch with the Team</h2>
+            <p class="section-subtitle">
+              For sponsorship, in-kind support, or any questions, feel free to
+              reach out to our team representatives or faculty mentors.
+            </p>
+
+            <ul class="contact-list">
+              <li>
+                <strong>Team Captain:</strong> Chirajdeep Patil ·
+                <a href="tel:+919922070641">+91-9922070641</a>
+              </li>
+              <li>
+                <strong>Vice Captain:</strong> Pratik Ratkar ·
+                <a href="tel:+917038234456">+91-70382 34456</a>
+              </li>
+              <li>
+                <strong>Faculty Coordinator (FC):</strong> Prof. Santosh Kulkarni ·
+                <a href="mailto:mitwings2026@gmail.com">mitwings2026@gmail.com</a>
+              </li>
+              <li>
+                <strong>Official Team Email:</strong>
+                <a href="mailto:mitwings2026@gmail.com">
+                  mitwings2026@gmail.com
+                </a>
+              </li>
+              <li>
+                <strong>Department:</strong> Mechanical Engineering,
+                Maharashtra Institute of Technology, Chh.Sambhaji Nagar, Maharashtra
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <div class="card">
+              <h3>Follow Our Journey</h3>
+              <p style="font-size: 0.86rem; color: var(--text-muted);">
+                We’ll regularly share progress, workshop stories, and
+                competition highlights on our social media pages.
+              </p>
+
+              <div class="social-row">
+                <a class="social-chip" 
+                  href="https://www.instagram.com/team_wings_2026?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" 
+                  target="_blank" 
+                  rel="noreferrer">
+                  Instagram · @team_wings_2026
+                </a>
+              </div>
+
+              <p style="margin-top: 0.9rem; font-size: 0.8rem; color: var(--text-muted);">
+                Follow us for updates, workshop photos, and competition progress.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="footer-inner">
+        <div>
+          © 2025 Team Wings · Department of Mechanical Engineering ·
+          Maharashtra Institute of Technology
+        </div>
+        <div class="footer-links">
+          <a href="#home">Back to top</a>
+          <a href="#donate">Donate</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- SCROLL TO TOP BUTTON -->
+    <button class="scroll-top" id="scrollTopBtn" aria-label="Scroll to top">
+      ↑
+    </button>
+  </div>
+
+  <!-- LIGHTBOX MODAL FOR GALLERY -->
+  <div class="lightbox" id="lightbox">
+    <div class="lightbox-backdrop" id="lightboxBackdrop"></div>
+    <div class="lightbox-content">
+      <button class="lightbox-close" id="lightboxClose" aria-label="Close image">
+        ×
+      </button>
+      <img id="lightboxImage" src="" alt="Expanded view" />
+      <div class="lightbox-caption" id="lightboxCaption"></div>
+    </div>
+  </div>
+
+  <!-- External JS -->
+  <script src="script.js"></script>
+</body>
+</html>
